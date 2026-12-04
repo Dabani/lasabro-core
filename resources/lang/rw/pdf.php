@@ -1,0 +1,33 @@
+<?php
+
+// Printable forms (PDF)
+return [
+    'title' => 'Uruhushya rwo gusohora ibikoresho',
+    'status' => 'Imiterere',
+    'requested_by' => 'Byasabwe na',
+    'destination' => 'Aho bijya',
+    'departure' => 'Itariki yo gusohoka',
+    'expected_return' => 'Itariki yo kugaruka',
+    'purpose' => 'Impamvu',
+    'tag' => 'Nimero y\'igikoresho',
+    'description' => 'Ibisobanuro by\'igikoresho',
+    'serial' => 'Nimero y\'uruhererekane',
+    'approved_by' => 'Byemejwe na',
+    'it_check' => 'Byasohowe / byagaruwe na (IT / umutekano)',
+    'date' => 'Itariki',
+    'signature' => 'Umukono',
+    'name' => 'Izina',
+    'footer' => 'Byakozwe ku wa :date. Byemewe gusa iyo biriho imikono isabwa.',
+    'cert_title' => 'Icyemezo cyo gusiba inyandiko',
+    'cert_text' => 'Abasinye hasi bemeza ko inyandiko zanditse hasi zasibwe nyuma yo kwemezwa, igihe cyo kuzibika kirangiye.',
+    'method' => 'Uburyo bwo gusiba',
+    'witness' => 'Umutangabuhamya',
+    'records_count' => 'Umubare w\'inyandiko',
+    'reference' => 'Nimero',
+    'index_code' => 'Kode y\'urutonde',
+    'record_title' => 'Umutwe',
+    'category' => 'Icyiciro',
+    'retention_until' => 'Igihe cyo kubika cyarangiye',
+    'proposed_by' => 'Byatanzwe na',
+    'executed_by' => 'Gusiba byakozwe na',
+];

@@ -1,0 +1,33 @@
+<?php
+
+// Printable forms (PDF)
+return [
+    'title' => 'Autorisation de sortie de matériel',
+    'status' => 'Statut',
+    'requested_by' => 'Demandé par',
+    'destination' => 'Destination',
+    'departure' => 'Date de départ',
+    'expected_return' => 'Retour prévu',
+    'purpose' => 'Motif',
+    'tag' => 'Étiquette d\'actif',
+    'description' => 'Description du matériel',
+    'serial' => 'N° de série',
+    'approved_by' => 'Autorisé / approuvé par',
+    'it_check' => 'Sorti / retourné par (IT / sécurité)',
+    'date' => 'Date',
+    'signature' => 'Signature',
+    'name' => 'Nom',
+    'footer' => 'Généré le :date. Valable uniquement avec les signatures requises.',
+    'cert_title' => 'Certificat de destruction de documents',
+    'cert_text' => 'Les soussignés certifient que les documents listés ci-dessous ont été éliminés après approbation, à la fin de leur durée de conservation.',
+    'method' => 'Méthode de destruction',
+    'witness' => 'Témoin',
+    'records_count' => 'Nombre de documents',
+    'reference' => 'Référence',
+    'index_code' => 'Code d\'index',
+    'record_title' => 'Titre',
+    'category' => 'Catégorie',
+    'retention_until' => 'Fin de conservation',
+    'proposed_by' => 'Proposé par',
+    'executed_by' => 'Destruction effectuée par',
+];

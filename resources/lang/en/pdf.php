@@ -1,0 +1,33 @@
+<?php
+
+// Printable forms (PDF)
+return [
+    'title' => 'Equipment Movement Authorization',
+    'status' => 'Status',
+    'requested_by' => 'Requested by',
+    'destination' => 'Destination',
+    'departure' => 'Departure date',
+    'expected_return' => 'Expected return',
+    'purpose' => 'Purpose',
+    'tag' => 'Asset tag',
+    'description' => 'Equipment description',
+    'serial' => 'Serial no.',
+    'approved_by' => 'Authorised / approved by',
+    'it_check' => 'Checked out / returned by (IT / security)',
+    'date' => 'Date',
+    'signature' => 'Signature',
+    'name' => 'Name',
+    'footer' => 'Generated on :date. Valid only with the required signatures.',
+    'cert_title' => 'Records Destruction Certificate',
+    'cert_text' => 'The undersigned certify that the records listed below were disposed of after approval, at the end of their retention period.',
+    'method' => 'Method of destruction',
+    'witness' => 'Witness',
+    'records_count' => 'Number of records',
+    'reference' => 'Reference',
+    'index_code' => 'Index code',
+    'record_title' => 'Title',
+    'category' => 'Category',
+    'retention_until' => 'Retention ended',
+    'proposed_by' => 'Proposed by',
+    'executed_by' => 'Destruction carried out by',
+];
